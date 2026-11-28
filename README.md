@@ -17,3 +17,7 @@ Requirements: the Figma MCP server (for `use_figma`, `download_assets`, `upload_
 - `SKILL.md`: when to use the skill, the core rules and the workflow
 - `references/`: owner profile checklist, design system, writing rules, Figma notes, publishing, QA brief
 - `scripts/`: Figma builder and export, Lucide icons (ISC license), PDF and QA tools, site checks
+
+## License
+
+MIT. `scripts/icons.json` contains Lucide icons (ISC).
